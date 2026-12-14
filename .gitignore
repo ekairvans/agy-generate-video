@@ -1,0 +1,49 @@
+# Environment & OS
+.env
+.DS_Store
+
+# Local toolchains & dependencies
+.venv/
+.node/
+.npm-cache/
+node_modules/
+tools/
+__pycache__/
+*.pyc
+
+# Local AI agent config & memory
+.wolf/
+.claude/
+.opencode/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Generated media, renders & large assets
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.aiff
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.srt
+
+# Pipeline output & media directories
+dokumenter/episodes/
+dokumenter/reference/
+storyboard/img/
+storyboard/output/
+storyboard/remotion/public/
+storyboard/remotion/out/
+storyboard/projects/*/panels/
+storyboard/projects/*/audio/
+storyboard/projects/*/clips/

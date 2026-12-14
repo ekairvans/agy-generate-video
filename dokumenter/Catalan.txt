@@ -1,0 +1,12 @@
+python3 scripts/create_video_from_title.py --title "Deep Sea & Extreme Ocean Ecosystems" --episode EP12DEEPSEA
+
+ 1. Durasi 2 menit (120 detik):
+    python3 scripts/create_video_from_title.py --title "Deep Sea & Extreme Ocean Ecosystems" --episode EP12DEEPSEA --duration 2m
+
+  2. Durasi 10 menit (Bahasa Indonesia):
+    python3 scripts/create_video_from_title.py --title "Rahasia Kehidupan di Laut Dalam" --episode EP13LAUTDALAM --duration 10m
+
+  3. Durasi penuh ~47 menit (00:46:59:21):
+    python3 scripts/create_video_from_title.py --title "Deep Sea & Extreme Ocean Ecosystems" --episode EP14FULL --duration 00:46:59:21
+
+    

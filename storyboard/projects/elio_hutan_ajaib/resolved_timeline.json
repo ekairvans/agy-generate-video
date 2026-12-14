@@ -1,0 +1,112 @@
+{
+  "project_id": "elio_hutan_ajaib",
+  "title": "Petualangan di Hutan Ajaib Miniatur",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration": 21.72,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Memperkenalkan Hutan Ajaib Miniatur",
+      "start_sec": 0.0,
+      "end_sec": 2.0,
+      "duration": 2.0,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Memperkenalkan Hutan Ajaib Miniatur",
+      "start_sec": 2.0,
+      "end_sec": 5.0,
+      "duration": 3.0,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "dialogue": "Teman-teman, lihat!"
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Memperkenalkan Hutan Ajaib Miniatur",
+      "start_sec": 5.0,
+      "end_sec": 7.0,
+      "duration": 2.0,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": "Ini bukan hutan biasa."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Memperkenalkan Hutan Ajaib Miniatur",
+      "start_sec": 7.0,
+      "end_sec": 9.0,
+      "duration": 2.0,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.18,
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 1 - Memperkenalkan Hutan Ajaib Miniatur",
+      "start_sec": 9.0,
+      "end_sec": 10.97,
+      "duration": 1.97,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Ini adalah hutan ajaib miniatur!"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Keajaiban Hutan Mulai Hidup",
+      "start_sec": 10.97,
+      "end_sec": 12.97,
+      "duration": 2.0,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.15,
+      "dialogue": "Waaah!"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Keajaiban Hutan Mulai Hidup",
+      "start_sec": 12.97,
+      "end_sec": 14.97,
+      "duration": 2.0,
+      "camera_motion": "tilt_down",
+      "zoom_intensity": 1.15,
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Keajaiban Hutan Mulai Hidup",
+      "start_sec": 14.97,
+      "end_sec": 16.97,
+      "duration": 2.0,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_09",
+      "scene": "Scene 2 - Keajaiban Hutan Mulai Hidup",
+      "start_sec": 16.97,
+      "end_sec": 19.52,
+      "duration": 2.55,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.1,
+      "dialogue": "Lihat! Hutannya hidup!"
+    },
+    {
+      "shot_id": "shot_10",
+      "scene": "Scene 2 - Keajaiban Hutan Mulai Hidup",
+      "start_sec": 19.52,
+      "end_sec": 21.72,
+      "duration": 2.2,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Jangan-jangan ada peri yang tinggal di dalamnya!"
+    }
+  ]
+}

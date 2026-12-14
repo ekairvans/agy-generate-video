@@ -1,0 +1,177 @@
+{
+  "project_id": "kereta_cahaya_di_dalam_terarium",
+  "title": "Kereta Cahaya di Dalam Terarium",
+  "fps": 30,
+  "aspect_ratio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "source_sheet": "img/Gemini_Generated_Image_kreta-cahaya.jpeg",
+  "transition": {
+    "type": "none",
+    "duration": 0.0
+  },
+  "audio": {
+    "tts_engine": "edge-tts",
+    "voice": "id-ID-ArdiNeural",
+    "pitch": "+18Hz",
+    "rate": "+5%",
+    "bgm_path": "projects/kereta_cahaya_di_dalam_terarium/audio/bgm_magic.wav",
+    "ducking": true,
+    "target_lufs": -18
+  },
+  "subtitles": {
+    "enabled": true,
+    "burn_in": true
+  },
+  "characters": [
+    {
+      "name": "Raka",
+      "description": "Anak laki-laki 9 tahun, penjelajah cilik, teliti, ekspresif, rambut cokelat ikal, kaos biru.",
+      "style_anchor": "3D AI Fantasy World, sinematik, detail tinggi, warna hangat dan magis"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 0.0,
+      "end_sec": 2.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.038, "y": 0.236, "w": 0.165, "h": 0.144, "unit": "norm" },
+      "shot_size": "Establishing (Wide Shot)",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "action": "Raka mengarahkan senter dengan menunjuk terarium.",
+      "dialogue": "Haha! Waaah!",
+      "detail": "Menampilkan Raka, meja belajar, dan terarium secara utuh."
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 2.0,
+      "end_sec": 5.0,
+      "duration": 3.0,
+      "crop_box": { "x": 0.227, "y": 0.236, "w": 0.165, "h": 0.144, "unit": "norm" },
+      "shot_size": "Medium Close Up (MCU)",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "action": "Raka mencondongkan tubuh mulai berbicara.",
+      "dialogue": "Teman-teman, lihat!",
+      "detail": "Ekspresi ceria, kontak mata ke kamera."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 5.0,
+      "end_sec": 7.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.416, "y": 0.236, "w": 0.165, "h": 0.144, "unit": "norm" },
+      "shot_size": "Medium Shot (MS)",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "action": "Raka menunjuk gerbong kereta di miniatur.",
+      "dialogue": "Ini bukan hutan biasa.",
+      "detail": "Fokus ke gestur dan arah tunjuk."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 7.0,
+      "end_sec": 9.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.605, "y": 0.236, "w": 0.165, "h": 0.144, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Detail Objek",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.18,
+      "action": "Kamera mendekat ke stasiun menatap detail keindahan terarium.",
+      "dialogue": "",
+      "detail": "Nuansa magis, warna cerah, cahaya hangat."
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 9.0,
+      "end_sec": 10.0,
+      "duration": 1.0,
+      "crop_box": { "x": 0.794, "y": 0.236, "w": 0.165, "h": 0.144, "unit": "norm" },
+      "shot_size": "Close Up (CU)",
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "action": "Raka menoleh cepat ke kamera.",
+      "dialogue": "Ini adalah kereta cahaya miniatur!",
+      "detail": "Ekspresi penuh semangat, penutup Scene 1."
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 10.0,
+      "end_sec": 12.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.038, "y": 0.608, "w": 0.165, "h": 0.136, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Reaksi Raka",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.15,
+      "action": "Raka terkejut melihat perubahan.",
+      "dialogue": "Waaah!",
+      "detail": "Ekspresi takjub dan mata berbinar."
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 12.0,
+      "end_sec": 14.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.227, "y": 0.608, "w": 0.165, "h": 0.136, "unit": "norm" },
+      "shot_size": "Detail Shot - Kereta & Air Terjun",
+      "camera_motion": "tilt_down",
+      "zoom_intensity": 1.15,
+      "action": "Kereta melintasi jembatan dan air terjun.",
+      "dialogue": "",
+      "detail": "Efek air realistis, kilau magis, lumut bercahaya."
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.416, "y": 0.608, "w": 0.165, "h": 0.136, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Kereta & Peri",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "action": "Cahaya dan peri kecil mengikuti kereta.",
+      "dialogue": "",
+      "detail": "Sayap bercahaya, percikan cahaya, suasana magis."
+    },
+    {
+      "shot_id": "shot_09",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.605, "y": 0.608, "w": 0.165, "h": 0.136, "unit": "norm" },
+      "shot_size": "Medium Shot (MS)",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.1,
+      "action": "Raka mendekat menatap dengan penuh kagum.",
+      "dialogue": "Lihat! Hutannya hidup!",
+      "detail": "Interaksi visual antara Raka dan keajaiban terarium."
+    },
+    {
+      "shot_id": "shot_10",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 18.0,
+      "end_sec": 20.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.794, "y": 0.608, "w": 0.165, "h": 0.136, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Penutup",
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "action": "Raka tersenyum kagum sambil mengucapkan dugaan.",
+      "dialogue": "Jangan-jangan ada peri yang tinggal di dalamnya!",
+      "detail": "Ekspresi penasaran dan penuh imajinasi."
+    }
+  ]
+}

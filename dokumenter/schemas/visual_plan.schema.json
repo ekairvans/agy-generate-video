@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EP10COLDSEEPS Visual Plan",
+  "description": "Timeline plan produced by 01smartvisualplanner and verified by 00ehumanguardtrimmer for FFmpeg concat assembly.",
+  "type": "object",
+  "required": [
+    "episode_id",
+    "target_duration_range_sec",
+    "max_duration_sec",
+    "audio_master",
+    "look_profile",
+    "segments"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "const": "EP10COLDSEEPS"
+    },
+    "target_duration_range_sec": {
+      "type": "object",
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "number", "default": 1200 },
+        "max": { "type": "number", "default": 2700 }
+      }
+    },
+    "max_duration_sec": {
+      "type": "number",
+      "default": 2820,
+      "description": "Hard upper bound (~47 min) compatible with Mac concat workflow."
+    },
+    "audio_master": {
+      "type": "object",
+      "required": ["path", "target_lufs"],
+      "properties": {
+        "path": { "type": "string", "default": "vomastered18lufs.wav" },
+        "target_lufs": { "type": "number", "const": -18 }
+      }
+    },
+    "srt_path": { "type": "string" },
+    "glossary_path": { "type": "string", "default": "abyssglossary.json" },
+    "look_profile": {
+      "type": "object",
+      "required": ["color_preset", "vignette_name", "vignette_overlay_path"],
+      "properties": {
+        "color_preset": { "type": "string", "const": "Cold Night Git" },
+        "vignette_name": { "type": "string", "const": "Vignette" },
+        "vignette_overlay_path": { "type": "string", "default": "softvignettedark.png" },
+        "vignette_opacity": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.65 }
+      }
+    },
+    "render_spec": {
+      "type": "object",
+      "properties": {
+        "width": { "type": "integer", "default": 1920 },
+        "height": { "type": "integer", "default": 1080 },
+        "fps": { "type": "number", "default": 30 },
+        "pix_fmt": { "type": "string", "default": "yuv420p" },
+        "video_encoder": { "type": "string", "default": "h264_videotoolbox" },
+        "audio_encoder": { "type": "string", "default": "aac_at" }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "segment_id",
+          "asset_id",
+          "timeline_start_sec",
+          "timeline_end_sec",
+          "source_in_sec",
+          "source_out_sec",
+          "human_guard_verified"
+        ],
+        "properties": {
+          "segment_id": { "type": "string" },
+          "asset_id": { "type": "string" },
+          "timeline_start_sec": { "type": "number", "minimum": 0 },
+          "timeline_end_sec": { "type": "number", "minimum": 0 },
+          "source_in_sec": { "type": "number", "minimum": 0 },
+          "source_out_sec": { "type": "number", "minimum": 0 },
+          "human_guard_verified": { "type": "boolean" },
+          "glossary_term": { "type": "string" },
+          "apply_cold_night_git": { "type": "boolean", "default": true },
+          "apply_vignette": { "type": "boolean", "default": true }
+        }
+      }
+    }
+  }
+}

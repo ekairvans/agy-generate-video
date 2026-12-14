@@ -1,0 +1,112 @@
+{
+  "project_id": "kereta_cahaya_v2",
+  "title": "Kereta Cahaya di Dalam Terarium",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration": 25.45,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 0.0,
+      "end_sec": 2.84,
+      "duration": 2.84,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "dialogue": "Wah, terarium ini masih bagus di sudut meja..."
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 2.84,
+      "end_sec": 5.84,
+      "duration": 3.0,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "dialogue": "Ada rel dan stasiun kecil di dalam kaca ini."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 5.84,
+      "end_sec": 8.06,
+      "duration": 2.22,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": "Tapi keretanya sudah lama tidak berjalan..."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 8.06,
+      "end_sec": 10.12,
+      "duration": 2.06,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.18,
+      "dialogue": "Seandainya kamu bisa bergerak lagi..."
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 1 - Menemukan Terarium Stasiun Mini",
+      "start_sec": 10.12,
+      "end_sec": 13.25,
+      "duration": 3.13,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Tunggu! Rodanya baru saja berputar!"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 13.25,
+      "end_sec": 16.1,
+      "duration": 2.85,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.15,
+      "dialogue": "Wah! Lampunya menyala semua!"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 16.1,
+      "end_sec": 19.01,
+      "duration": 2.91,
+      "camera_motion": "pan_left",
+      "zoom_intensity": 1.15,
+      "dialogue": "Keretanya jalan! Sungguh ajaib!"
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 19.01,
+      "end_sec": 21.01,
+      "duration": 2.0,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": "Ada penumpang kecil di dalam gerbong!"
+    },
+    {
+      "shot_id": "shot_09",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 21.01,
+      "end_sec": 23.41,
+      "duration": 2.4,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.1,
+      "dialogue": "Ini bukan mainan biasa, mereka hidup!"
+    },
+    {
+      "shot_id": "shot_10",
+      "scene": "Scene 2 - Kereta Mini Mulai Berjalan",
+      "start_sec": 23.41,
+      "end_sec": 25.45,
+      "duration": 2.04,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Ke mana petualangan kalian selanjutnya?"
+    }
+  ]
+}

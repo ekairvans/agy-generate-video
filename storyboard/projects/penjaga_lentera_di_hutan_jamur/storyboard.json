@@ -1,0 +1,183 @@
+{
+  "project_id": "penjaga_lentera_di_hutan_jamur",
+  "title": "Penjaga Lentera di Hutan Jamur",
+  "fps": 30,
+  "aspect_ratio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "source_sheet": "img/Gemini_Generated_Image_neu72lneu72lneu7.jpeg",
+  "transition": {
+    "type": "none",
+    "duration": 0.0
+  },
+  "audio": {
+    "tts_engine": "chatterbox_id",
+    "voice": "id-ID-ArdiNeural",
+    "pitch": "+12Hz",
+    "rate": "+0%",
+    "chatterbox_ref_wav": "projects/penjaga_lentera_di_hutan_jamur/audio/taro_ref.wav",
+    "bgm_path": "projects/penjaga_lentera_di_hutan_jamur/audio/bgm_magic.wav",
+    "ducking": true,
+    "target_lufs": -18
+  },
+  "subtitles": {
+    "enabled": true,
+    "burn_in": true
+  },
+  "characters": [
+    {
+      "name": "Taro",
+      "description": "Anak laki-laki 8 tahun, rambut acak gelap, kacamata bulat, rompi hijau zaitun, kemeja krem, celana cokelat, penuh rasa ingin tahu, lembut, suka berkebun.",
+      "style_anchor": "3D AI Fantasy World, sinematik, senja ungu/indigo dengan cahaya keemasan hangat"
+    },
+    {
+      "name": "Pippo",
+      "description": "Burung hantu mini berbulu lumut bercahaya lembut yang menyimpan cahaya senja.",
+      "style_anchor": "3D AI Fantasy World, bulu lumut bercahaya keemasan"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Jejak Cahaya di Kebun Jamur",
+      "start_sec": 0.0,
+      "end_sec": 2.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.0257, "y": 0.3031, "w": 0.1764, "h": 0.0753, "unit": "norm" },
+      "shot_size": "Establishing (Wide Shot) - Crane Down",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "action": "Kagum: Taro masuk ke kebun jamur raksasa membawa keranjang kecil.",
+      "dialogue": "Wah, jamur-jamurnya sudah mulai berpendar...",
+      "detail": "Kebun jamur raksasa bercahaya biru-keemasan saat senja."
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Jejak Cahaya di Kebun Jamur",
+      "start_sec": 2.0,
+      "end_sec": 5.0,
+      "duration": 3.0,
+      "crop_box": { "x": 0.2186, "y": 0.3031, "w": 0.1764, "h": 0.0753, "unit": "norm" },
+      "shot_size": "Medium Close Up (MCU) - Static",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.10,
+      "action": "Penasaran: Taro mencondongkan tubuh melihat lentera kaca redup di dekat akar pohon.",
+      "dialogue": "Kenapa lentera senja di sini padam ya?",
+      "detail": "Lentera kuno redup, jamur-jamur lumut berkilau remang."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Jejak Cahaya di Kebun Jamur",
+      "start_sec": 5.0,
+      "end_sec": 7.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.4115, "y": 0.3031, "w": 0.1764, "h": 0.0753, "unit": "norm" },
+      "shot_size": "Medium Shot (MS) - Pan Right",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.10,
+      "action": "Berbisik: Taro berlutut dan menunjuk pelan ke arah atas lentera.",
+      "dialogue": "Sst... ada burung hantu kecil di atasnya!",
+      "detail": "Pippo si burung hantu lumut kecil berpendar keemasan."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Jejak Cahaya di Kebun Jamur",
+      "start_sec": 7.0,
+      "end_sec": 9.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.6045, "y": 0.3031, "w": 0.1764, "h": 0.0753, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Detail Makhluk",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "action": "Takjub: Pippo mengedipkan mata, bulu lumutnya berpendar hangat.",
+      "dialogue": "Halo... kamu penunggu lentera ini ya?",
+      "detail": "Detail bulu lumut bercahaya, percikan cahaya senja."
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 1 - Jejak Cahaya di Kebun Jamur",
+      "start_sec": 9.0,
+      "end_sec": 10.0,
+      "duration": 1.0,
+      "crop_box": { "x": 0.7974, "y": 0.3031, "w": 0.1764, "h": 0.0753, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Ekspresi Taro",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "action": "Bersemangat: Taro tersenyum ramah dan mengulurkan jari telunjuknya.",
+      "dialogue": "Maukah kamu bantu aku menyalakannya lagi?",
+      "detail": "Ekspresi penuh harap, penutup Scene 1."
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Lentera Senja Menyala Kembali",
+      "start_sec": 10.0,
+      "end_sec": 12.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.0257, "y": 0.6297, "w": 0.1764, "h": 0.0783, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Reaksi Taro & Pippo",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.10,
+      "action": "Terharu: Pippo melompat ringan ke atas jari Taro sambil berpendar terang.",
+      "dialogue": "Terima kasih, kecil... sentuhanmu hangat sekali.",
+      "detail": "Cahaya keemasan menerangi wajah Taro dan Pippo."
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Lentera Senja Menyala Kembali",
+      "start_sec": 12.0,
+      "end_sec": 14.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.2186, "y": 0.6297, "w": 0.1764, "h": 0.0783, "unit": "norm" },
+      "shot_size": "Detail Shot - Lentera Menyala",
+      "camera_motion": "tilt_down",
+      "zoom_intensity": 1.10,
+      "action": "Gembira: Pippo terbang melingkar di atas lentera, cahaya keemasan turun ke sumbu.",
+      "dialogue": "Lihat! Lenteranya mulai bersinar!",
+      "detail": "Lentera menyala terang, partikel cahaya keemasan merebak."
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Lentera Senja Menyala Kembali",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.4115, "y": 0.6297, "w": 0.1764, "h": 0.0783, "unit": "norm" },
+      "shot_size": "Medium Shot (MS) - Kebun Jamur Menyala",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "action": "Kagum: Cahaya lentera memicu seluruh kebun jamur menyala terang benderang.",
+      "dialogue": "Hebat! Seluruh kebun jamur ikut bercahaya!",
+      "detail": "Hamparan jamur bercahaya keemasan, ungu, dan biru senja."
+    },
+    {
+      "shot_id": "shot_09",
+      "scene": "Scene 2 - Lentera Senja Menyala Kembali",
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.6045, "y": 0.6297, "w": 0.1764, "h": 0.0783, "unit": "norm" },
+      "shot_size": "Medium Shot (MS) - Perjalanan Pulang",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.10,
+      "action": "Kagum: Taro mengangkat lentera yang terang, Pippo hinggap di pundaknya.",
+      "dialogue": "Jalan pulang sekarang jadi terang benderang!",
+      "detail": "Taro berjalan di jembatan daun raksasa, lentera bersinar keemasan."
+    },
+    {
+      "shot_id": "shot_10",
+      "scene": "Scene 2 - Lentera Senja Menyala Kembali",
+      "start_sec": 18.0,
+      "end_sec": 20.0,
+      "duration": 2.0,
+      "crop_box": { "x": 0.7974, "y": 0.6297, "w": 0.1764, "h": 0.0783, "unit": "norm" },
+      "shot_size": "Close Up (CU) - Penutup",
+      "camera_motion": "tilt_up",
+      "zoom_intensity": 1.08,
+      "action": "Penuh Harapan: Taro tersenyum bahagia memegang lentera, Pippo bersandar di bahunya.",
+      "dialogue": "Terima kasih Pippo, besok kita jaga lentera ini lagi.",
+      "detail": "Ekspresi bahagia, cahaya lentera menerangi hutan senja."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "project_id": "pencuri_bintang_di_atas_atap",
+  "title": "Pencuri Bintang di Atas Atap",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration": 29.61,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Misteri Cahaya Jatuh di Loteng",
+      "start_sec": 0.0,
+      "end_sec": 2.42,
+      "duration": 2.42,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.12,
+      "dialogue": "Malam ini langitnya cerah sekali!"
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Misteri Cahaya Jatuh di Loteng",
+      "start_sec": 2.42,
+      "end_sec": 6.06,
+      "duration": 3.64,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "dialogue": "Eh? Ada cahaya jatuh di dekat jemuran..."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Misteri Cahaya Jatuh di Loteng",
+      "start_sec": 6.06,
+      "end_sec": 8.88,
+      "duration": 2.82,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": "Sst... ada sesuatu di balik peti itu."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Misteri Cahaya Jatuh di Loteng",
+      "start_sec": 8.88,
+      "end_sec": 12.85,
+      "duration": 3.97,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.18,
+      "dialogue": "Astaga... dia benar-benar memegang bintang!"
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 1 - Misteri Cahaya Jatuh di Loteng",
+      "start_sec": 12.85,
+      "end_sec": 15.03,
+      "duration": 2.18,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Aku harus melihatnya lebih dekat!"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Persahabatan Cahaya Malam",
+      "start_sec": 15.03,
+      "end_sec": 18.31,
+      "duration": 3.28,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.15,
+      "dialogue": "Halo kecil... jangan takut, aku tidak jahat."
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Persahabatan Cahaya Malam",
+      "start_sec": 18.31,
+      "end_sec": 21.11,
+      "duration": 2.8,
+      "camera_motion": "tilt_down",
+      "zoom_intensity": 1.15,
+      "dialogue": "Wah! Hangat sekali sentuhanmu..."
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Persahabatan Cahaya Malam",
+      "start_sec": 21.11,
+      "end_sec": 23.85,
+      "duration": 2.74,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.15,
+      "dialogue": "Kamu mau menunjukkan bintang ini padaku?"
+    },
+    {
+      "shot_id": "shot_09",
+      "scene": "Scene 2 - Persahabatan Cahaya Malam",
+      "start_sec": 23.85,
+      "end_sec": 26.32,
+      "duration": 2.47,
+      "camera_motion": "tilt_up",
+      "zoom_intensity": 1.15,
+      "dialogue": "Wah... dia terbang kembali ke langit!"
+    },
+    {
+      "shot_id": "shot_10",
+      "scene": "Scene 2 - Persahabatan Cahaya Malam",
+      "start_sec": 26.32,
+      "end_sec": 29.61,
+      "duration": 3.29,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Sampai jumpa lagi, si pencuri bintang!"
+    }
+  ]
+}
