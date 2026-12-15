@@ -1,0 +1,457 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AntiGrafityStoryboardV2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project_id", "title", "fps", "resolution", "shots"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0", "2.0"],
+      "default": "2.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "audience": {
+      "type": "string",
+      "enum": ["teen_adult", "young_adult", "adult", "general"],
+      "default": "teen_adult"
+    },
+    "narrative_architecture": {
+      "type": "string",
+      "enum": ["but_therefore", "kishotenketsu", "hybrid"],
+      "default": "hybrid"
+    },
+    "fps": { "type": "integer", "minimum": 12, "maximum": 60, "default": 24 },
+    "aspect_ratio": {
+      "type": "string",
+      "enum": ["16:9", "9:16", "1:1"],
+      "default": "16:9"
+    },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 320, "maximum": 3840 },
+        "height": { "type": "integer", "minimum": 320, "maximum": 3840 }
+      }
+    },
+    "export": {
+      "type": "object",
+      "properties": {
+        "overscan_pct": { "type": "number", "minimum": 0, "maximum": 0.25, "default": 0.12 },
+        "color_space": { "type": "string", "enum": ["bt709"], "default": "bt709" },
+        "master_prores": { "type": "boolean", "default": false },
+        "delivery_h264": { "type": "boolean", "default": true }
+      }
+    },
+    "story_bible": {
+      "type": "object",
+      "properties": {
+        "logline": { "type": "string" },
+        "premise_truth": { "type": "string" },
+        "theme_question": { "type": "string" },
+        "motif_object": { "type": "string" },
+        "bookend_visual": { "type": "string" },
+        "ending_type": {
+          "type": "string",
+          "enum": ["bittersweet_growth", "earned_clarity", "quiet_shift", "open_resonant"],
+          "default": "bittersweet_growth"
+        }
+      }
+    },
+    "color_script": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "act": { "type": "string" },
+          "mood": { "type": "string" },
+          "bg_hex": { "type": "string" },
+          "accent_hex": { "type": "string" },
+          "shadow_hex": { "type": "string" }
+        }
+      }
+    },
+    "source_sheet": {
+      "type": "string",
+      "description": "Optional relative path inside frame-to-frame/ to a composite storyboard grid image."
+    },
+    "atmosphere": {
+      "type": "string",
+      "enum": [
+        "none",
+        "city_rain",
+        "night_room",
+        "cafe_warm",
+        "overcast_dusk",
+        "fluorescent_office",
+        "phone_glow",
+        "subtle_grain",
+        "magic_dust",
+        "fireflies",
+        "warm_flicker",
+        "mist"
+      ],
+      "default": "subtle_grain",
+      "description": "Default procedural atmospheric FX applied to shots."
+    },
+    "transition": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["none", "fade", "dissolve", "slideleft", "slideright"],
+          "default": "none"
+        },
+        "duration": { "type": "number", "minimum": 0.0, "maximum": 2.0, "default": 0.25 }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "tts_engine": {
+          "type": "string",
+          "enum": ["edge-tts", "macos_say", "voicebox", "chatterbox_id", "custom_wav", "none"],
+          "default": "edge-tts"
+        },
+        "voice": { "type": "string", "default": "id-ID-ArdiNeural" },
+        "pitch": { "type": "string" },
+        "rate": { "type": "string" },
+        "chatterbox_ref_wav": { "type": "string" },
+        "voicebox_url": { "type": "string", "default": "http://127.0.0.1:17493" },
+        "voicebox_profile_id": { "type": "string" },
+        "voicebox_engine": { "type": "string", "default": "chatterbox" },
+        "voicebox_language": { "type": "string", "default": "ms" },
+        "voice_profiles": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "tts_engine": { "type": "string" },
+              "voice": { "type": "string" },
+              "pitch": { "type": "string" },
+              "rate": { "type": "string" },
+              "chatterbox_ref_wav": { "type": "string" }
+            }
+          }
+        },
+        "ambient_bed": {
+          "type": "string",
+          "enum": ["none", "rain_night", "room_fan", "city_dusk", "cafe_murmur", "clock_quiet", "train_station"],
+          "default": "room_fan"
+        },
+        "ambient_gain_db": { "type": "number", "minimum": -45, "maximum": -6, "default": -26 },
+        "bgm_mood": {
+          "type": "string",
+          "enum": ["none", "grounded_lofi", "tense_minimal", "melancholy_piano", "warm_acoustic", "magic"],
+          "default": "grounded_lofi"
+        },
+        "bgm_path": { "type": "string" },
+        "ducking": { "type": "boolean", "default": true },
+        "target_lufs": { "type": "number", "default": -14 }
+      }
+    },
+    "subtitles": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": true },
+        "burn_in": { "type": "boolean", "default": false },
+        "style": {
+          "type": "string",
+          "enum": ["keyword_callout", "minimal_clean", "locked_caption", "none"],
+          "default": "keyword_callout"
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "description"],
+        "properties": {
+          "character_id": { "type": "string" },
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "description": { "type": "string" },
+          "style_anchor": { "type": "string" },
+          "want": { "type": "string" },
+          "need": { "type": "string" },
+          "flaw": { "type": "string" },
+          "contradiction": { "type": "string" },
+          "voice_profile": { "type": "string" },
+          "model_pack": { "type": "string" },
+          "palette": {
+            "type": "object",
+            "properties": {
+              "skin": { "type": "string" },
+              "hair": { "type": "string" },
+              "top": { "type": "string" },
+              "accent": { "type": "string" },
+              "outline": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "duration", "camera_motion"],
+        "properties": {
+          "shot_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "scene": { "type": "string" },
+          "beat_type": {
+            "type": "string",
+            "enum": [
+              "hook",
+              "ki_setup",
+              "sho_develop",
+              "but_complication",
+              "therefore_consequence",
+              "ten_shift",
+              "sequel_reaction",
+              "ketsu_payoff",
+              "bookend_close"
+            ]
+          },
+          "value_shift": {
+            "type": "object",
+            "properties": {
+              "from": { "type": "string" },
+              "to": { "type": "string" }
+            }
+          },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0.5 },
+          "ma_pause_sec": { "type": "number", "minimum": 0.0, "maximum": 6.0, "default": 0.0 },
+          "reaction_shot": { "type": "boolean", "default": false },
+          "exposure": {
+            "type": "string",
+            "enum": ["1s", "2s", "3s", "hold", "moving_hold"],
+            "default": "2s"
+          },
+          "speaker": { "type": "string" },
+          "emotion": {
+            "type": "string",
+            "enum": [
+              "neutral",
+              "guarded",
+              "anxious",
+              "amused_dry",
+              "awkward",
+              "hurt",
+              "angry_quiet",
+              "relieved",
+              "shocked",
+              "reflective"
+            ],
+            "default": "neutral"
+          },
+          "subtext": { "type": "string" },
+          "status_shift": {
+            "type": "string",
+            "enum": ["neutral", "high_to_low", "low_to_high", "steady_high", "steady_low"],
+            "default": "neutral"
+          },
+          "image_path": { "type": "string" },
+          "video_path": {
+            "type": "string",
+            "description": "Optional relative path inside frame-to-frame/ to an AI-generated or pre-rendered video clip."
+          },
+          "atmosphere": {
+            "type": "string",
+            "enum": [
+              "none",
+              "city_rain",
+              "night_room",
+              "cafe_warm",
+              "overcast_dusk",
+              "fluorescent_office",
+              "phone_glow",
+              "subtle_grain",
+              "magic_dust",
+              "fireflies",
+              "warm_flicker",
+              "mist"
+            ]
+          },
+          "crop_box": {
+            "type": "object",
+            "description": "Pixel or normalized crop box on source_sheet: {x, y, w, h}.",
+            "required": ["x", "y", "w", "h"],
+            "properties": {
+              "x": { "type": "number", "minimum": 0 },
+              "y": { "type": "number", "minimum": 0 },
+              "w": { "type": "number", "exclusiveMinimum": 0 },
+              "h": { "type": "number", "exclusiveMinimum": 0 },
+              "unit": { "type": "string", "enum": ["px", "norm"], "default": "norm" }
+            }
+          },
+          "shot_size": {
+            "type": "string",
+            "enum": ["ELS", "LS", "MS", "MCU", "CU", "ECU", "OTS", "TWO_SHOT", "INSERT"]
+          },
+          "camera_motion": {
+            "type": "string",
+            "enum": [
+              "zoom_in",
+              "zoom_out",
+              "pan_left",
+              "pan_right",
+              "tilt_up",
+              "tilt_down",
+              "static",
+              "handheld_subtle",
+              "push_in_tension"
+            ],
+            "default": "static"
+          },
+          "zoom_intensity": { "type": "number", "minimum": 1.0, "maximum": 2.5, "default": 1.08 },
+          "blocking": {
+            "type": "object",
+            "properties": {
+              "location": {
+                "type": "string",
+                "enum": [
+                  "kos_room_night",
+                  "warung_rain",
+                  "train_platform_dusk",
+                  "office_night",
+                  "street_alley_night",
+                  "cafe_window",
+                  "custom_asset"
+                ]
+              },
+              "bg_image": { "type": "string" },
+              "bg_grade": {
+                "type": "string",
+                "enum": ["original", "night_cool", "dusk_warm", "rain_muted", "dawn_soft"],
+                "default": "original"
+              },
+              "time_of_day": { "type": "string", "enum": ["morning", "afternoon", "dusk", "night"] },
+              "proxemics": { "type": "string", "enum": ["intimate", "personal", "social", "distant"] },
+              "foreground_barrier": { "type": "boolean", "default": false },
+              "actors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "character_id": { "type": "string" },
+                    "x": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+                    "y": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+                    "scale": { "type": "number", "minimum": 0.3, "maximum": 2.5 },
+                    "facing": { "type": "string", "enum": ["left", "right", "front", "away"] },
+                    "pose": {
+                      "type": "string",
+                      "enum": [
+                        "idle_stand",
+                        "sit_slouch",
+                        "hold_phone",
+                        "hand_pocket",
+                        "gesture_explain",
+                        "look_away",
+                        "lean_forward",
+                        "arms_crossed"
+                      ]
+                    },
+                    "expression": {
+                      "type": "string",
+                      "enum": [
+                        "neutral",
+                        "guarded",
+                        "anxious",
+                        "amused_dry",
+                        "awkward",
+                        "hurt",
+                        "angry_quiet",
+                        "relieved",
+                        "shocked",
+                        "reflective"
+                      ]
+                    },
+                    "slide_in": { "type": "string", "enum": ["none", "left", "right"] },
+                    "eye_dart_dir": { "type": "string", "enum": ["center", "left", "right", "down"] }
+                  }
+                }
+              }
+            }
+          },
+          "visual_ui": {
+            "type": "object",
+            "properties": {
+              "phone_chat": {
+                "type": "object",
+                "properties": {
+                  "contact": { "type": "string" },
+                  "timestamp": { "type": "string" },
+                  "messages": { "type": "array", "items": { "type": "string" } },
+                  "read_receipt": { "type": "string" },
+                  "typing_bubble": { "type": "boolean" }
+                }
+              },
+              "keyword_callout": { "type": "string" },
+              "grayscale_contrast": { "type": "boolean" },
+              "impact_frame": { "type": "boolean" },
+              "smear_burst": { "type": "boolean" }
+            }
+          },
+          "sfx_cues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["sfx", "at_sec"],
+              "properties": {
+                "sfx": {
+                  "type": "string",
+                  "enum": [
+                    "phone_ping",
+                    "phone_vibrate",
+                    "typing_click",
+                    "door_close",
+                    "mug_set",
+                    "footstep_soft",
+                    "rain_thunder_distant",
+                    "train_bell",
+                    "sigh_breath",
+                    "whoosh_cut",
+                    "impact_thud",
+                    "clock_tick"
+                  ]
+                },
+                "at_sec": { "type": "number", "minimum": 0.0 },
+                "gain_db": { "type": "number", "minimum": -30, "maximum": 6, "default": -8 }
+              }
+            }
+          },
+          "bgm_cue": {
+            "type": "string",
+            "enum": ["normal", "duck", "swell", "silence_drop", "fade_out", "none"],
+            "default": "normal"
+          },
+          "audio_cut": {
+            "type": "string",
+            "enum": ["hard", "j_cut", "l_cut"],
+            "default": "hard"
+          },
+          "transition_out": {
+            "type": "string",
+            "enum": ["cut", "fade", "dissolve", "hard_cut_contrast"],
+            "default": "cut"
+          },
+          "action": { "type": "string" },
+          "video_prompt": { "type": "string", "description": "English motion prompt for AI image-to-video." },
+          "dialogue": { "type": "string" },
+          "audio_path": { "type": "string" },
+          "detail": { "type": "string" }
+        }
+      }
+    }
+  }
+}

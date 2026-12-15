@@ -1,0 +1,447 @@
+{
+  "schema_version": "2.0",
+  "project_id": "kanvas_hampir_ditutup",
+  "title": "Kanvas yang Hampir Ditutup",
+  "fps": 24,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "total_duration": 45.691,
+  "total_frames": 1097,
+  "characters": [
+    {
+      "character_id": "rumi",
+      "name": "Rumi",
+      "role": "protagonist",
+      "description": "Ilustrator muda bersweater rajut kuning mustard penuh noda cat dan celana jeans gulung (asset asli dari ref_karakter).",
+      "style_anchor": "2D hand-drawn cel-shaded character from assets/extracted/characters/rumi",
+      "want": "Dapat persetujuan proyek klien agar merasa pilihannya tidak salah.",
+      "need": "Berhenti mengukur harga dirinya dari satu email penolakan.",
+      "flaw": "Mudah menutup diri dan ingin berhenti setiap kali merasa karyanya kurang diakui.",
+      "contradiction": "Tampak santai dengan sweater penuh noda cat tapi diam-diam sangat keras menghakimi dirinya sendiri.",
+      "voice_profile": "narrator_intimate",
+      "model_pack": "assets/extracted/characters/rumi"
+    },
+    {
+      "character_id": "yuna",
+      "name": "Yuna",
+      "role": "confidant_counterpart",
+      "description": "Teman lama peracik teh di kafe sudut jalan dengan celemek linen dan cangkir hangat (asset asli dari ref_karakter).",
+      "style_anchor": "2D hand-drawn cel-shaded character from assets/extracted/characters/yuna",
+      "want": "Membuat Rumi tetap berani menaruh karyanya di dunia.",
+      "need": "Menemani dengan jujur tanpa terdengar menggurui.",
+      "flaw": "Sering menanggapi keluhan serius dengan komentar santai yang bikin Rumi terdiam.",
+      "contradiction": "Kelihatan sibuk mengurus kedai tapi diam-diam paling mengingat karya lama teman-temannya.",
+      "voice_profile": "friend_bright",
+      "model_pack": "assets/extracted/characters/yuna"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Act 1 - Kamar Kerja Tengah Malam",
+      "beat_type": "hook",
+      "start_sec": 0.0,
+      "end_sec": 8.177,
+      "duration": 8.177,
+      "start_frame": 0,
+      "end_frame": 196,
+      "duration_frames": 196,
+      "ma_pause_sec": 0.8,
+      "reaction_shot": false,
+      "exposure": "moving_hold",
+      "shot_size": "MS",
+      "camera_motion": "push_in_tension",
+      "zoom_intensity": 1.07,
+      "speaker": "rumi",
+      "emotion": "guarded",
+      "subtext": "Berusaha terlihat tenang di depan layar padahal sudah empat kali revisinya ditolak.",
+      "status_shift": "steady_low",
+      "atmosphere": "night_room",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/bedroom_desk.png",
+        "bg_grade": "night_cool",
+        "time_of_day": "night",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.62,
+            "y": 0.96,
+            "scale": 1.05,
+            "facing": "left",
+            "pose": "idle_stand",
+            "expression": "guarded",
+            "slide_in": "none",
+            "eye_dart_dir": "left"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [
+        {
+          "sfx": "clock_tick",
+          "at_sec": 0.4,
+          "gain_db": -16
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "j_cut",
+      "transition_out": "cut",
+      "dialogue": "Yang paling melelahkan dari ditolak itu bukan marahnya... tapi waktu kamu mulai percaya jangan-jangan memang karyamu nggak cukup bagus."
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Act 1 - Gang Belakang Hujan",
+      "beat_type": "but_complication",
+      "start_sec": 8.177,
+      "end_sec": 16.646,
+      "duration": 8.469,
+      "start_frame": 196,
+      "end_frame": 400,
+      "duration_frames": 204,
+      "ma_pause_sec": 0.6,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "LS",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.08,
+      "speaker": "rumi",
+      "emotion": "hurt",
+      "subtext": "Mulai menyerah sebelum sakitnya bertambah; memilih jalan paling aman.",
+      "status_shift": "high_to_low",
+      "atmosphere": "city_rain",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/rainy_alley_night.png",
+        "bg_grade": "rain_muted",
+        "time_of_day": "night",
+        "proxemics": "distant",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.44,
+            "y": 0.95,
+            "scale": 0.86,
+            "facing": "right",
+            "pose": "idle_stand",
+            "expression": "hurt",
+            "slide_in": "left",
+            "eye_dart_dir": "down"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [
+        {
+          "sfx": "footstep_soft",
+          "at_sec": 0.6,
+          "gain_db": -11
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Malam itu aku pulang lewat gang belakang sambil mikir, kayaknya besok kuas ini kusimpan aja di laci paling bawah. Cari kerja lain yang lebih aman."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Act 2 - Kedai Sudut Jalan",
+      "beat_type": "sho_develop",
+      "start_sec": 16.646,
+      "end_sec": 21.446,
+      "duration": 4.8,
+      "start_frame": 400,
+      "end_frame": 515,
+      "duration_frames": 115,
+      "ma_pause_sec": 0.5,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "TWO_SHOT",
+      "camera_motion": "static",
+      "zoom_intensity": 1.05,
+      "speaker": "yuna",
+      "emotion": "amused_dry",
+      "subtext": "Yuna menyentil pesimisme Rumi dengan santai tanpa menggurui.",
+      "status_shift": "low_to_high",
+      "atmosphere": "cafe_warm",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/city_street_cafe.png",
+        "bg_grade": "dusk_warm",
+        "time_of_day": "dusk",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.3,
+            "y": 0.94,
+            "scale": 0.92,
+            "facing": "right",
+            "pose": "idle_stand",
+            "expression": "awkward",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          },
+          {
+            "character_id": "yuna",
+            "x": 0.68,
+            "y": 0.94,
+            "scale": 0.92,
+            "facing": "left",
+            "pose": "idle_stand",
+            "expression": "amused_dry",
+            "slide_in": "right",
+            "eye_dart_dir": "left"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [
+        {
+          "sfx": "mug_set",
+          "at_sec": 0.8,
+          "gain_db": -12
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Kalau setiap kali ditolak satu orang kamu langsung tutup toko, ya kedai ini udah bangkrut dari bulan kedua, Rum."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Act 2 - Rooftop Malam (Ma)",
+      "beat_type": "sequel_reaction",
+      "start_sec": 21.446,
+      "end_sec": 24.846,
+      "duration": 3.4,
+      "start_frame": 515,
+      "end_frame": 596,
+      "duration_frames": 81,
+      "ma_pause_sec": 1.8,
+      "reaction_shot": true,
+      "exposure": "moving_hold",
+      "shot_size": "LS",
+      "camera_motion": "static",
+      "zoom_intensity": 1.04,
+      "speaker": "none",
+      "emotion": "reflective",
+      "subtext": "Keheningan penuh tanpa musik; membiarkan kata-kata Yuna mengendap di kepala.",
+      "status_shift": "neutral",
+      "atmosphere": "night_room",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/city_rooftop_night.png",
+        "bg_grade": "original",
+        "time_of_day": "night",
+        "proxemics": "distant",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.5,
+            "y": 0.95,
+            "scale": 0.88,
+            "facing": "right",
+            "pose": "idle_stand",
+            "expression": "reflective",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          }
+        ]
+      },
+      "visual_ui": {
+        "grayscale_contrast": true
+      },
+      "sfx_cues": [
+        {
+          "sfx": "sigh_breath",
+          "at_sec": 1.3,
+          "gain_db": -11
+        }
+      ],
+      "bgm_cue": "silence_drop",
+      "audio_cut": "hard",
+      "transition_out": "hard_cut_contrast",
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Act 3 - Pesan dari Kedai",
+      "beat_type": "ten_shift",
+      "start_sec": 24.846,
+      "end_sec": 29.646,
+      "duration": 4.8,
+      "start_frame": 596,
+      "end_frame": 712,
+      "duration_frames": 116,
+      "ma_pause_sec": 0.6,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "MCU",
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.07,
+      "speaker": "yuna",
+      "emotion": "shocked",
+      "subtext": "Karya yang Rumi anggap gagal ternyata diam-diam berarti besar bagi orang asing.",
+      "status_shift": "low_to_high",
+      "atmosphere": "phone_glow",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/bedroom_desk.png",
+        "bg_grade": "night_cool",
+        "time_of_day": "night",
+        "proxemics": "intimate",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.34,
+            "y": 0.99,
+            "scale": 1.15,
+            "facing": "right",
+            "pose": "idle_stand",
+            "expression": "shocked",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          }
+        ]
+      },
+      "visual_ui": {
+        "phone_chat": {
+          "contact": "Yuna",
+          "timestamp": "22:14",
+          "messages": [
+            "Tadi ada anak SMA nanya siapa yang gambar poster hujan di dinding kedai.",
+            "Katanya bikin dia betah nugas tiap sore."
+          ],
+          "read_receipt": "Baru saja",
+          "typing_bubble": false
+        }
+      },
+      "sfx_cues": [
+        {
+          "sfx": "phone_vibrate",
+          "at_sec": 0.25,
+          "gain_db": -7
+        }
+      ],
+      "bgm_cue": "duck",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Tadi ada anak SMA nanya siapa yang gambar poster hujan di dinding kedai. Katanya gambar itu satu-satunya alasan dia betah nugas tiap sore."
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Act 3 - Satu Lembar Lagi",
+      "beat_type": "therefore_consequence",
+      "start_sec": 29.646,
+      "end_sec": 38.464,
+      "duration": 8.818,
+      "start_frame": 712,
+      "end_frame": 923,
+      "duration_frames": 211,
+      "ma_pause_sec": 0.7,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "MCU",
+      "camera_motion": "push_in_tension",
+      "zoom_intensity": 1.06,
+      "speaker": "rumi",
+      "emotion": "reflective",
+      "subtext": "Tidak ada keajaiban instan, tapi keberanian untuk mencoba satu kali lagi kembali.",
+      "status_shift": "neutral",
+      "atmosphere": "subtle_grain",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/bedroom_desk.png",
+        "bg_grade": "dawn_soft",
+        "time_of_day": "morning",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.56,
+            "y": 0.98,
+            "scale": 1.08,
+            "facing": "left",
+            "pose": "idle_stand",
+            "expression": "reflective",
+            "slide_in": "none",
+            "eye_dart_dir": "left"
+          }
+        ]
+      },
+      "visual_ui": {
+        "keyword_callout": "SATU KARYA LAGI."
+      },
+      "sfx_cues": [
+        {
+          "sfx": "phone_ping",
+          "at_sec": 0.4,
+          "gain_db": -14
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "l_cut",
+      "transition_out": "cut",
+      "dialogue": "Email penolakannya masih ada di kotak masuk. Tapi pagi ini, untuk pertama kalinya dalam dua minggu... aku nggak lagi ngerasa salah pilih jalan."
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Act 4 - Bookend Pagi Hangat",
+      "beat_type": "bookend_close",
+      "start_sec": 38.464,
+      "end_sec": 45.691,
+      "duration": 7.227,
+      "start_frame": 923,
+      "end_frame": 1097,
+      "duration_frames": 174,
+      "ma_pause_sec": 1.4,
+      "reaction_shot": false,
+      "exposure": "moving_hold",
+      "shot_size": "LS",
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.06,
+      "speaker": "rumi",
+      "emotion": "relieved",
+      "subtext": "Kamar yang persis sama dengan Shot 1, kini terang oleh matahari pagi dan ketenangan batin.",
+      "status_shift": "neutral",
+      "atmosphere": "subtle_grain",
+      "blocking": {
+        "location": "custom_asset",
+        "bg_image": "assets/extracted/backgrounds/bedroom_desk.png",
+        "bg_grade": "original",
+        "time_of_day": "morning",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "rumi",
+            "x": 0.58,
+            "y": 0.96,
+            "scale": 1.0,
+            "facing": "left",
+            "pose": "idle_stand",
+            "expression": "relieved",
+            "slide_in": "none",
+            "eye_dart_dir": "left"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [],
+      "bgm_cue": "fade_out",
+      "audio_cut": "hard",
+      "transition_out": "fade",
+      "dialogue": "Nggak harus disukai semua orang. Cukup terus bikin satu karya lagi... buat satu orang yang diam-diam butuh."
+    }
+  ]
+}

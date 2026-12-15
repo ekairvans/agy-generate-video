@@ -1,0 +1,133 @@
+{
+  "project_id": "storytime_proto",
+  "title": "Nyasar di Hutan Lentera",
+  "fps": 30,
+  "aspect_ratio": "16:9",
+  "resolution": {
+    "width": 1280,
+    "height": 720
+  },
+  "atmosphere": "none",
+  "transition": {
+    "type": "none",
+    "duration": 0.0
+  },
+  "audio": {
+    "tts_engine": "chatterbox_id",
+    "voice": "id-ID-ArdiNeural",
+    "chatterbox_ref_wav": "assets/audio/taro_ref.wav",
+    "bgm_path": "assets/audio/bgm_magic.wav",
+    "ducking": true,
+    "target_lufs": -18
+  },
+  "subtitles": {
+    "enabled": false,
+    "burn_in": false
+  },
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Setup",
+      "start_sec": 0.0,
+      "end_sec": 2.8,
+      "duration": 2.8,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Raka muncul di hutan malam sambil bingung melihat lentera padam.",
+      "dialogue": "Jadi ceritanya gua nyasar di hutan pinus, dan lentera gua... mati total!",
+      "image_path": "projects/storytime_proto/panels/shot_01.png"
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Deadpan Rain",
+      "start_sec": 2.8,
+      "end_sec": 5.2,
+      "duration": 2.4,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "atmosphere": "none",
+      "action": "Close-up lentera padam, warna jadi hitam putih + hujan sedih.",
+      "dialogue": "Serius deh, baterai nol persen, gelap banget, gak kelihatan apa-apa.",
+      "image_path": "projects/storytime_proto/panels/shot_02.png"
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Shocked Reveal",
+      "start_sec": 5.2,
+      "end_sec": 7.6,
+      "duration": 2.4,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Hard cut cerah! Lumi melesat masuk dari kanan, Raka kaget melotot.",
+      "dialogue": "Eh tunggu! Tiba-tiba ada kunang-kunang kristal terbang lewat depan muka gua!",
+      "image_path": "projects/storytime_proto/panels/shot_03.png"
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Slide-In Reaction",
+      "start_sec": 7.6,
+      "end_sec": 10.2,
+      "duration": 2.6,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Raka meluncur masuk dari kanan mengamati Lumi dengan mata berbinar dan ikon hati.",
+      "dialogue": "Lucu banget lagi, sayapnya nyala emas-cyan, gua langsung ajak temenan dong!",
+      "image_path": "projects/storytime_proto/panels/shot_04.png"
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 2 - Plan & Callout",
+      "start_sec": 10.2,
+      "end_sec": 12.6,
+      "duration": 2.4,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Raka menunjuk lentera dengan pose cepat dan balon ikon ide.",
+      "dialogue": "Gua punya ide: gimana kalau dia masuk ke lentera tua gua ini?",
+      "image_path": "projects/storytime_proto/panels/shot_05.png"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Golden Burst",
+      "start_sec": 12.6,
+      "end_sec": 15.0,
+      "duration": 2.4,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Lumi masuk ke lentera, ledakan cahaya emas + speedlines + callout TERANG!",
+      "dialogue": "Begitu dia masuk... BOOM! Lenteranya langsung nyala terang banget!",
+      "image_path": "projects/storytime_proto/panels/shot_06.png"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Tactical Forest",
+      "start_sec": 15.0,
+      "end_sec": 17.8,
+      "duration": 2.8,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Peta hutan dari atas: satu per satu lentera pohon menyala dengan garis cahaya.",
+      "dialogue": "Gokilnya, satu per satu lentera di seluruh hutan ikut nyala semua!",
+      "image_path": "projects/storytime_proto/panels/shot_07.png"
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Happy Outro",
+      "start_sec": 17.8,
+      "end_sec": 20.5,
+      "duration": 2.7,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "atmosphere": "none",
+      "action": "Raka pose bangga ^w^ bersama Lumi di bahu di hutan yang kini cerah hangat.",
+      "dialogue": "Dari nyasar gelap-gelapan, malah jadi petualangan paling keren malam ini!",
+      "image_path": "projects/storytime_proto/panels/shot_08.png"
+    }
+  ]
+}

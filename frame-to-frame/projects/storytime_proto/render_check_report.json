@@ -1,0 +1,78 @@
+{
+  "project_id": "storytime_proto",
+  "video_path": "/Users/macbookprom1/Documents/AntiGrafity/storyboard/output/storytime_proto_animatic.mp4",
+  "duration_sec": 34.3,
+  "expected_duration_sec": 34.28,
+  "audio_mean_db": -16.4,
+  "audio_max_db": -1.4,
+  "frame_stats": [
+    {
+      "t": 1.989,
+      "mean_rgb": [
+        103.7,
+        110.7,
+        117.4
+      ],
+      "stddev": [
+        53.9,
+        53.8,
+        53.6
+      ]
+    },
+    {
+      "t": 10.9905,
+      "mean_rgb": [
+        113.5,
+        116.2,
+        117.1
+      ],
+      "stddev": [
+        54.7,
+        55.2,
+        53.2
+      ]
+    },
+    {
+      "t": 19.603,
+      "mean_rgb": [
+        114.0,
+        118.1,
+        118.3
+      ],
+      "stddev": [
+        55.5,
+        56.2,
+        55.8
+      ]
+    },
+    {
+      "t": 27.613,
+      "mean_rgb": [
+        116.2,
+        156.4,
+        132.7
+      ],
+      "stddev": [
+        47.5,
+        41.7,
+        30.9
+      ]
+    },
+    {
+      "t": 31.8655,
+      "mean_rgb": [
+        122.0,
+        122.7,
+        110.5
+      ],
+      "stddev": [
+        57.7,
+        53.9,
+        48.9
+      ]
+    }
+  ],
+  "issues": [],
+  "warnings": [],
+  "passed": true
+}

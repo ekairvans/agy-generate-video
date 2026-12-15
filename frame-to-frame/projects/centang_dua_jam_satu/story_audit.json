@@ -1,0 +1,14 @@
+{
+  "audience": "teen_adult",
+  "score": 100,
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "metrics": {
+    "shot_count": 7,
+    "character_count": 2,
+    "value_shift_count": 7,
+    "has_ma_or_reaction": true,
+    "has_silence_drop": true
+  }
+}

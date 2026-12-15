@@ -1,0 +1,471 @@
+{
+  "schema_version": "2.0",
+  "project_id": "centang_dua_jam_satu",
+  "title": "Centang Dua Jam 01.47",
+  "fps": 24,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "total_duration": 49.348,
+  "total_frames": 1184,
+  "characters": [
+    {
+      "character_id": "raka",
+      "name": "Raka",
+      "role": "protagonist",
+      "description": "Mahasiswa/pekerja muda 21 tahun, jaket kanvas abu-olive, rambut hitam agak berantakan, tampak tenang di luar tapi sering gelisah.",
+      "style_anchor": "grounded cel-shaded 2D teen-adult human, warm dark-navy outlines, clean silhouette",
+      "want": "Terlihat baik-baik saja dan tidak merepotkan siapa pun.",
+      "need": "Berani mengakui batas diri dan berhenti menyembunyikan rasa takut di balik gengsi.",
+      "flaw": "Menutup luka dengan diam, menunda percakapan penting, dan sok cuek.",
+      "contradiction": "Pelit membeli makan untuk diri sendiri tapi selalu siap menolong teman saat diminta.",
+      "voice_profile": "narrator_intimate",
+      "palette": {
+        "skin": "#E6C1A3",
+        "hair": "#212432",
+        "top": "#4A5A54",
+        "accent": "#C89D66",
+        "outline": "#1C1F2B"
+      }
+    },
+    {
+      "character_id": "dimas",
+      "name": "Dimas",
+      "role": "confidant_counterpart",
+      "description": "Teman lama sebaya, kemeja flanel biru tua, bicara langsung dan praktis, kadang terlihat cuek tapi peka pada perubahan kecil.",
+      "style_anchor": "grounded cel-shaded 2D teen-adult human, distinct hair silhouette and warm blue flannel",
+      "want": "Menjaga pertemanan tetap jujur tanpa drama berkepanjangan.",
+      "need": "Belajar memberi ruang bagi orang yang belum siap bercerita.",
+      "flaw": "Terlalu cepat menyimpulkan ketika lawan bicaranya diam.",
+      "contradiction": "Sering mengejek di permukaan tapi menyimpan perhatian besar lewat tindakan sepele.",
+      "voice_profile": "friend_calm",
+      "palette": {
+        "skin": "#DBA989",
+        "hair": "#2E2623",
+        "top": "#354F6B",
+        "accent": "#D4C2A8",
+        "outline": "#1C1F2B"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Act 1 - Kamar Kos 01.47",
+      "beat_type": "hook",
+      "start_sec": 0.0,
+      "end_sec": 8.309,
+      "duration": 8.309,
+      "start_frame": 0,
+      "end_frame": 199,
+      "duration_frames": 199,
+      "ma_pause_sec": 0.9,
+      "reaction_shot": false,
+      "exposure": "moving_hold",
+      "shot_size": "MCU",
+      "camera_motion": "push_in_tension",
+      "zoom_intensity": 1.08,
+      "speaker": "raka",
+      "emotion": "guarded",
+      "subtext": "Berpura-pura santai padahal sudah mengecek layar berkali-kali sejak jam sebelas.",
+      "status_shift": "steady_low",
+      "atmosphere": "phone_glow",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "night",
+        "proxemics": "intimate",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.42,
+            "y": 0.62,
+            "scale": 1.15,
+            "facing": "right",
+            "pose": "hold_phone",
+            "expression": "guarded",
+            "slide_in": "none",
+            "eye_dart_dir": "down"
+          }
+        ]
+      },
+      "visual_ui": {
+        "phone_chat": {
+          "contact": "Dimas",
+          "timestamp": "01:47",
+          "messages": [
+            "Bro, soal kemarin sori ya gue cabut duluan."
+          ],
+          "read_receipt": "Dibaca 23:42",
+          "typing_bubble": false
+        }
+      },
+      "sfx_cues": [
+        {
+          "sfx": "clock_tick",
+          "at_sec": 0.4,
+          "gain_db": -16
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "j_cut",
+      "transition_out": "cut",
+      "dialogue": "Lucunya, yang bikin nggak bisa tidur itu bukan pesannya nggak dibalas... tapi tulisan 'dibaca' yang muncul tiga detik setelah terkirim."
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Act 1 - Kilas Balik Warung Kopi",
+      "beat_type": "sho_develop",
+      "start_sec": 8.309,
+      "end_sec": 16.54,
+      "duration": 8.231,
+      "start_frame": 199,
+      "end_frame": 397,
+      "duration_frames": 198,
+      "ma_pause_sec": 0.4,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "TWO_SHOT",
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.08,
+      "speaker": "raka",
+      "emotion": "awkward",
+      "subtext": "Malu mengakui isi dompet sedang tipis sehingga memilih tersinggung dan pergi.",
+      "status_shift": "high_to_low",
+      "atmosphere": "cafe_warm",
+      "blocking": {
+        "location": "cafe_window",
+        "time_of_day": "night",
+        "proxemics": "social",
+        "foreground_barrier": true,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.3,
+            "y": 0.64,
+            "scale": 0.95,
+            "facing": "right",
+            "pose": "arms_crossed",
+            "expression": "awkward",
+            "slide_in": "none",
+            "eye_dart_dir": "down"
+          },
+          {
+            "character_id": "dimas",
+            "x": 0.72,
+            "y": 0.64,
+            "scale": 0.95,
+            "facing": "left",
+            "pose": "gesture_explain",
+            "expression": "neutral",
+            "slide_in": "right",
+            "eye_dart_dir": "left"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [
+        {
+          "sfx": "mug_set",
+          "at_sec": 1.1,
+          "gain_db": -12
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Kemarin dia cuma nyeletuk soal patungan yang belum lunas. Nada bicaranya biasa aja. Tapi entah kenapa di kepalaku bunyinya kayak sindiran."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Act 2 - Indikator Mengetik",
+      "beat_type": "but_complication",
+      "start_sec": 16.54,
+      "end_sec": 23.487,
+      "duration": 6.947,
+      "start_frame": 397,
+      "end_frame": 564,
+      "duration_frames": 167,
+      "ma_pause_sec": 0.8,
+      "reaction_shot": false,
+      "exposure": "1s",
+      "shot_size": "CU",
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "speaker": "raka",
+      "emotion": "anxious",
+      "subtext": "Menyusun skenario terburuk sambil berharap masih dimaafkan.",
+      "status_shift": "steady_low",
+      "atmosphere": "phone_glow",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "night",
+        "proxemics": "intimate",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.4,
+            "y": 0.6,
+            "scale": 1.25,
+            "facing": "right",
+            "pose": "lean_forward",
+            "expression": "anxious",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          }
+        ]
+      },
+      "visual_ui": {
+        "phone_chat": {
+          "contact": "Dimas",
+          "timestamp": "01:49",
+          "messages": [
+            "Bro, soal kemarin sori ya gue cabut duluan."
+          ],
+          "read_receipt": "sedang mengetik...",
+          "typing_bubble": true
+        }
+      },
+      "sfx_cues": [
+        {
+          "sfx": "typing_click",
+          "at_sec": 0.6,
+          "gain_db": -10
+        }
+      ],
+      "bgm_cue": "swell",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Tiga titik itu muncul. Di kepala langsung muter lima kemungkinan kalimat paling menyakitkan yang mungkin lagi dia ketik."
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Act 2 - Hening Setelah Titik Hilang",
+      "beat_type": "sequel_reaction",
+      "start_sec": 23.487,
+      "end_sec": 26.887,
+      "duration": 3.4,
+      "start_frame": 564,
+      "end_frame": 645,
+      "duration_frames": 81,
+      "ma_pause_sec": 1.8,
+      "reaction_shot": true,
+      "exposure": "moving_hold",
+      "shot_size": "CU",
+      "camera_motion": "static",
+      "zoom_intensity": 1.08,
+      "speaker": "none",
+      "emotion": "hurt",
+      "subtext": "Kalah oleh keheningan; tidak ada suara narasi, hanya napas dan layar redup.",
+      "status_shift": "high_to_low",
+      "atmosphere": "night_room",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "night",
+        "proxemics": "intimate",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.5,
+            "y": 0.62,
+            "scale": 1.32,
+            "facing": "front",
+            "pose": "sit_slouch",
+            "expression": "hurt",
+            "slide_in": "none",
+            "eye_dart_dir": "down"
+          }
+        ]
+      },
+      "visual_ui": {
+        "grayscale_contrast": true
+      },
+      "sfx_cues": [
+        {
+          "sfx": "sigh_breath",
+          "at_sec": 1.4,
+          "gain_db": -11
+        }
+      ],
+      "bgm_cue": "silence_drop",
+      "audio_cut": "hard",
+      "transition_out": "hard_cut_contrast",
+      "dialogue": ""
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Act 3 - Pesan Masuk",
+      "beat_type": "ten_shift",
+      "start_sec": 26.887,
+      "end_sec": 31.687,
+      "duration": 4.8,
+      "start_frame": 645,
+      "end_frame": 760,
+      "duration_frames": 115,
+      "ma_pause_sec": 0.6,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "MCU",
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.08,
+      "speaker": "dimas",
+      "emotion": "shocked",
+      "subtext": "Ternyata Dimas tidak marah soal uang — ia justru bingung kenapa Raka selalu menghilang tiap sedang susah.",
+      "status_shift": "low_to_high",
+      "atmosphere": "phone_glow",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "night",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.36,
+            "y": 0.62,
+            "scale": 1.15,
+            "facing": "right",
+            "pose": "hold_phone",
+            "expression": "shocked",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          }
+        ]
+      },
+      "visual_ui": {
+        "phone_chat": {
+          "contact": "Dimas",
+          "timestamp": "01:52",
+          "messages": [
+            "Gue ga mikirin duit itu, Rak.",
+            "Cuma capek tiap lo susah, lo selalu kabur duluan."
+          ],
+          "read_receipt": "Baru saja",
+          "typing_bubble": false
+        }
+      },
+      "sfx_cues": [
+        {
+          "sfx": "phone_vibrate",
+          "at_sec": 0.25,
+          "gain_db": -7
+        }
+      ],
+      "bgm_cue": "duck",
+      "audio_cut": "hard",
+      "transition_out": "cut",
+      "dialogue": "Gue nggak pernah mikirin duit patungan itu, Rak. Gue cuma capek tiap lo lagi berat, lo selalu mutusin sendiri buat menghilang."
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Act 3 - Pilihan Tanpa Alasan",
+      "beat_type": "therefore_consequence",
+      "start_sec": 31.687,
+      "end_sec": 41.302,
+      "duration": 9.615,
+      "start_frame": 760,
+      "end_frame": 991,
+      "duration_frames": 231,
+      "ma_pause_sec": 0.7,
+      "reaction_shot": false,
+      "exposure": "2s",
+      "shot_size": "MCU",
+      "camera_motion": "static",
+      "zoom_intensity": 1.08,
+      "speaker": "raka",
+      "emotion": "reflective",
+      "subtext": "Berhenti mengarang alasan manis; untuk pertama kalinya mengetik kalimat yang jujur dan tidak sempurna.",
+      "status_shift": "neutral",
+      "atmosphere": "night_room",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "night",
+        "proxemics": "intimate",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.48,
+            "y": 0.62,
+            "scale": 1.18,
+            "facing": "front",
+            "pose": "hold_phone",
+            "expression": "reflective",
+            "slide_in": "none",
+            "eye_dart_dir": "down"
+          }
+        ]
+      },
+      "visual_ui": {
+        "keyword_callout": "JUJUR AJA."
+      },
+      "sfx_cues": [
+        {
+          "sfx": "typing_click",
+          "at_sec": 1.8,
+          "gain_db": -12
+        }
+      ],
+      "bgm_cue": "normal",
+      "audio_cut": "l_cut",
+      "transition_out": "cut",
+      "dialogue": "Dua menit gue mikir mau nyari alasan apa lagi. Akhirnya semua gue hapus... terus cuma ngetik: 'Iya, kemarin dompet gue lagi kosong banget. Maaf ya.'"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Act 4 - Bookend Pagi Tipis",
+      "beat_type": "bookend_close",
+      "start_sec": 41.302,
+      "end_sec": 49.348,
+      "duration": 8.046,
+      "start_frame": 991,
+      "end_frame": 1184,
+      "duration_frames": 193,
+      "ma_pause_sec": 1.4,
+      "reaction_shot": false,
+      "exposure": "moving_hold",
+      "shot_size": "LS",
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.08,
+      "speaker": "raka",
+      "emotion": "relieved",
+      "subtext": "Masalah finansial belum tiba-tiba hilang, tapi dinding gengsi sudah terbuka.",
+      "status_shift": "neutral",
+      "atmosphere": "overcast_dusk",
+      "blocking": {
+        "location": "kos_room_night",
+        "time_of_day": "morning",
+        "proxemics": "personal",
+        "foreground_barrier": false,
+        "actors": [
+          {
+            "character_id": "raka",
+            "x": 0.5,
+            "y": 0.64,
+            "scale": 0.92,
+            "facing": "right",
+            "pose": "idle_stand",
+            "expression": "relieved",
+            "slide_in": "none",
+            "eye_dart_dir": "right"
+          }
+        ]
+      },
+      "visual_ui": {},
+      "sfx_cues": [
+        {
+          "sfx": "phone_ping",
+          "at_sec": 0.5,
+          "gain_db": -11
+        }
+      ],
+      "bgm_cue": "fade_out",
+      "audio_cut": "hard",
+      "transition_out": "fade",
+      "dialogue": "Besok pagi saldo rekening gue tetap sama. Tapi anehnya, kamar sempit ini nggak terasa sesesak dua jam yang lalu."
+    }
+  ]
+}

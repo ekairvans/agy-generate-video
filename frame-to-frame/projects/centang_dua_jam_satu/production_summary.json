@@ -1,0 +1,22 @@
+{
+  "project_id": "centang_dua_jam_satu",
+  "stage": "final",
+  "title": "Centang Dua Jam 01.47",
+  "output_video": "/Users/macbookprom1/Documents/Antigravity/frame-to-frame/output/centang_dua_jam_satu_animatic.mp4",
+  "master_prores": null,
+  "story_audit": {
+    "audience": "teen_adult",
+    "score": 100,
+    "passed": true,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "shot_count": 7,
+      "character_count": 2,
+      "value_shift_count": 7,
+      "has_ma_or_reaction": true,
+      "has_silence_drop": true
+    }
+  },
+  "check_report": null
+}

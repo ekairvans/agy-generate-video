@@ -1,0 +1,133 @@
+{
+  "project_id": "petualangan_lentera_kecil",
+  "title": "Petualangan Lentera Kecil",
+  "fps": 30,
+  "aspect_ratio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "atmosphere": "magic_dust",
+  "transition": {
+    "type": "fade",
+    "duration": 0.22
+  },
+  "audio": {
+    "tts_engine": "chatterbox_id",
+    "voice": "id-ID-ArdiNeural",
+    "chatterbox_ref_wav": "assets/audio/taro_ref.wav",
+    "bgm_path": "assets/audio/bgm_magic.wav",
+    "ducking": true,
+    "target_lufs": -18
+  },
+  "subtitles": {
+    "enabled": true,
+    "burn_in": true
+  },
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 0.0,
+      "end_sec": 2.5,
+      "duration": 2.5,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "atmosphere": "mist",
+      "action": "Raka berjalan di jalan setapak hutan malam membawa lentera padam.",
+      "dialogue": "Hutan ini gelap sekali... ke mana semua cahayanya?",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_01.png"
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 2.5,
+      "end_sec": 5.0,
+      "duration": 2.5,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.1,
+      "atmosphere": "magic_dust",
+      "action": "Raka membungkuk mengamati lentera kristal di tunggul kayu.",
+      "dialogue": "Lihat... lentera tua ini seperti masih menyimpan sesuatu.",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_02.png"
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 5.0,
+      "end_sec": 7.5,
+      "duration": 2.5,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.08,
+      "atmosphere": "fireflies",
+      "action": "Lumi si kunang-kunang kristal terbang mendekat.",
+      "dialogue": "Eh! Ada kunang-kunang bercahaya keluar dari dalam hutan!",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_03.png"
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 7.5,
+      "end_sec": 10.0,
+      "duration": 2.5,
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.08,
+      "atmosphere": "warm_flicker",
+      "action": "Raka tersenyum menyapa Lumi sambil memegang lentera.",
+      "dialogue": "Hai teman kecil... mau membantuku menyalakan hutan ini?",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_04.png"
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 10.0,
+      "end_sec": 12.5,
+      "duration": 2.5,
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.1,
+      "atmosphere": "fireflies",
+      "action": "Lumi masuk ke lentera dan memancarkan sinar keemasan.",
+      "dialogue": "Wah! Cahayanya menyala begitu terang!",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_05.png"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 12.5,
+      "end_sec": 15.0,
+      "duration": 2.5,
+      "camera_motion": "tilt_up",
+      "zoom_intensity": 1.08,
+      "atmosphere": "warm_flicker",
+      "action": "Raka mengangkat lentera, pohon-pohon hutan ikut bersinar.",
+      "dialogue": "Satu per satu... seluruh hutan kembali bercahaya!",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_06.png"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 15.0,
+      "end_sec": 17.5,
+      "duration": 2.5,
+      "camera_motion": "pan_left",
+      "zoom_intensity": 1.08,
+      "atmosphere": "magic_dust",
+      "action": "Raka dan Lumi menatap lembah hutan yang kini berkilau.",
+      "dialogue": "Sekarang tidak ada lagi yang tersesat di malam sunyi.",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_07.png"
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 17.5,
+      "end_sec": 20.0,
+      "duration": 2.5,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.06,
+      "atmosphere": "fireflies",
+      "action": "Raka tersenyum hangat dengan Lumi di bahunya.",
+      "dialogue": "Petualangan cahaya kita baru saja dimulai!",
+      "image_path": "projects/petualangan_lentera_kecil/panels/shot_08.png"
+    }
+  ]
+}

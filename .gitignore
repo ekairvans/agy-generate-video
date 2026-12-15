@@ -6,6 +6,7 @@
 .venv/
 .node/
 .npm-cache/
+.remotion/
 node_modules/
 tools/
 __pycache__/
@@ -38,12 +39,8 @@ GEMINI.md
 *.srt
 
 # Pipeline output & media directories
-dokumenter/episodes/
-dokumenter/reference/
-storyboard/img/
-storyboard/output/
-storyboard/remotion/public/
-storyboard/remotion/out/
-storyboard/projects/*/panels/
-storyboard/projects/*/audio/
-storyboard/projects/*/clips/
+frame-to-frame/img/
+frame-to-frame/output/
+frame-to-frame/projects/*/panels/
+frame-to-frame/projects/*/audio/
+frame-to-frame/projects/*/clips/

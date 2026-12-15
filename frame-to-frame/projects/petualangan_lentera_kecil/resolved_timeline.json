@@ -1,0 +1,92 @@
+{
+  "project_id": "petualangan_lentera_kecil",
+  "title": "Petualangan Lentera Kecil",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration": 25.9,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 0.0,
+      "end_sec": 3.58,
+      "duration": 3.58,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "dialogue": "Hutan ini gelap sekali... ke mana semua cahayanya?"
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 3.58,
+      "end_sec": 7.21,
+      "duration": 3.63,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.1,
+      "dialogue": "Lihat... lentera tua ini seperti masih menyimpan sesuatu."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 7.21,
+      "end_sec": 10.84,
+      "duration": 3.63,
+      "camera_motion": "pan_right",
+      "zoom_intensity": 1.08,
+      "dialogue": "Eh! Ada kunang-kunang bercahaya keluar dari dalam hutan!"
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Misteri Lentera Padam",
+      "start_sec": 10.84,
+      "end_sec": 14.5,
+      "duration": 3.66,
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.08,
+      "dialogue": "Hai teman kecil... mau membantuku menyalakan hutan ini?"
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 14.5,
+      "end_sec": 17.31,
+      "duration": 2.81,
+      "camera_motion": "zoom_out",
+      "zoom_intensity": 1.1,
+      "dialogue": "Wah! Cahayanya menyala begitu terang!"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 17.31,
+      "end_sec": 20.27,
+      "duration": 2.96,
+      "camera_motion": "tilt_up",
+      "zoom_intensity": 1.08,
+      "dialogue": "Satu per satu... seluruh hutan kembali bercahaya!"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 20.27,
+      "end_sec": 23.18,
+      "duration": 2.91,
+      "camera_motion": "pan_left",
+      "zoom_intensity": 1.08,
+      "dialogue": "Sekarang tidak ada lagi yang tersesat di malam sunyi."
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Hutan Kembali Bercahaya",
+      "start_sec": 23.18,
+      "end_sec": 25.9,
+      "duration": 2.72,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.06,
+      "dialogue": "Petualangan cahaya kita baru saja dimulai!"
+    }
+  ]
+}

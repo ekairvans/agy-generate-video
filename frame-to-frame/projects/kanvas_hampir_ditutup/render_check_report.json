@@ -1,0 +1,149 @@
+{
+  "project_id": "kanvas_hampir_ditutup",
+  "video_path": "/Users/macbookprom1/Documents/Antigravity/frame-to-frame/output/kanvas_hampir_ditutup_animatic.mp4",
+  "duration_sec": 45.691,
+  "expected_duration_sec": 45.691,
+  "fps": 24.0,
+  "color_space": "bt709",
+  "audio_sample_rate": 48000,
+  "audio_mean_db": -17.5,
+  "audio_max_db": -1.5,
+  "frame_stats": [
+    {
+      "t": 3.67965,
+      "kind": "shot_01",
+      "mean_rgb": [
+        45.6,
+        49.5,
+        62.1
+      ],
+      "stddev": [
+        24.5,
+        24.7,
+        26.9
+      ],
+      "luma_mean": 49.7,
+      "luma_std": 24.6,
+      "value_spread": 81.0
+    },
+    {
+      "t": 11.98805,
+      "kind": "shot_02",
+      "mean_rgb": [
+        35.5,
+        41.1,
+        35.4
+      ],
+      "stddev": [
+        27.5,
+        27.6,
+        26.7
+      ],
+      "luma_mean": 38.7,
+      "luma_std": 27.4,
+      "value_spread": 83.0
+    },
+    {
+      "t": 22.976000000000003,
+      "kind": "shot_04",
+      "mean_rgb": [
+        28.9,
+        31.7,
+        30.9
+      ],
+      "stddev": [
+        29.5,
+        28.2,
+        27.8
+      ],
+      "luma_mean": 30.7,
+      "luma_std": 28.5,
+      "value_spread": 85.0
+    },
+    {
+      "t": 33.6141,
+      "kind": "shot_06",
+      "mean_rgb": [
+        153.3,
+        129.8,
+        109.9
+      ],
+      "stddev": [
+        49.3,
+        46.6,
+        42.7
+      ],
+      "luma_mean": 134.6,
+      "luma_std": 46.3,
+      "value_spread": 154.0
+    },
+    {
+      "t": 41.71615,
+      "kind": "shot_07",
+      "mean_rgb": [
+        155.9,
+        138.1,
+        120.8
+      ],
+      "stddev": [
+        49.7,
+        49.0,
+        46.0
+      ],
+      "luma_mean": 141.5,
+      "luma_std": 48.1,
+      "value_spread": 161.0
+    },
+    {
+      "t": 8.227,
+      "kind": "cut_01",
+      "mean_rgb": [
+        35.6,
+        41.4,
+        35.7
+      ],
+      "stddev": [
+        26.6,
+        26.8,
+        26.0
+      ],
+      "luma_mean": 38.9,
+      "luma_std": 26.6,
+      "value_spread": 82.0
+    },
+    {
+      "t": 16.696,
+      "kind": "cut_02",
+      "mean_rgb": [
+        118.8,
+        96.0,
+        68.6
+      ],
+      "stddev": [
+        44.0,
+        35.6,
+        31.3
+      ],
+      "luma_mean": 99.7,
+      "luma_std": 36.9,
+      "value_spread": 118.0
+    }
+  ],
+  "story_audit": {
+    "audience": "teen_adult",
+    "score": 100,
+    "passed": true,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "shot_count": 7,
+      "character_count": 2,
+      "value_shift_count": 7,
+      "has_ma_or_reaction": true,
+      "has_silence_drop": true
+    }
+  },
+  "issues": [],
+  "warnings": [],
+  "passed": true
+}

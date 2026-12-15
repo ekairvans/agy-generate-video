@@ -1,0 +1,92 @@
+{
+  "project_id": "storytime_proto",
+  "title": "Nyasar di Hutan Lentera",
+  "fps": 30,
+  "resolution": {
+    "width": 1280,
+    "height": 720
+  },
+  "total_duration": 34.28,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "scene": "Scene 1 - Setup",
+      "start_sec": 0.0,
+      "end_sec": 4.42,
+      "duration": 4.42,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Jadi ceritanya gua nyasar di hutan pinus, dan lentera gua... mati total!"
+    },
+    {
+      "shot_id": "shot_02",
+      "scene": "Scene 1 - Deadpan Rain",
+      "start_sec": 4.42,
+      "end_sec": 9.06,
+      "duration": 4.64,
+      "camera_motion": "zoom_in",
+      "zoom_intensity": 1.08,
+      "dialogue": "Serius deh, baterai nol persen, gelap banget, gak kelihatan apa-apa."
+    },
+    {
+      "shot_id": "shot_03",
+      "scene": "Scene 1 - Shocked Reveal",
+      "start_sec": 9.06,
+      "end_sec": 13.35,
+      "duration": 4.29,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Eh tunggu! Tiba-tiba ada kunang-kunang kristal terbang lewat depan muka gua!"
+    },
+    {
+      "shot_id": "shot_04",
+      "scene": "Scene 1 - Slide-In Reaction",
+      "start_sec": 13.35,
+      "end_sec": 17.92,
+      "duration": 4.57,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Lucu banget lagi, sayapnya nyala emas-cyan, gua langsung ajak temenan dong!"
+    },
+    {
+      "shot_id": "shot_05",
+      "scene": "Scene 2 - Plan & Callout",
+      "start_sec": 17.92,
+      "end_sec": 21.66,
+      "duration": 3.74,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Gua punya ide: gimana kalau dia masuk ke lentera tua gua ini?"
+    },
+    {
+      "shot_id": "shot_06",
+      "scene": "Scene 2 - Golden Burst",
+      "start_sec": 21.66,
+      "end_sec": 25.75,
+      "duration": 4.09,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Begitu dia masuk... BOOM! Lenteranya langsung nyala terang banget!"
+    },
+    {
+      "shot_id": "shot_07",
+      "scene": "Scene 2 - Tactical Forest",
+      "start_sec": 25.75,
+      "end_sec": 29.89,
+      "duration": 4.14,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Gokilnya, satu per satu lentera di seluruh hutan ikut nyala semua!"
+    },
+    {
+      "shot_id": "shot_08",
+      "scene": "Scene 2 - Happy Outro",
+      "start_sec": 29.89,
+      "end_sec": 34.28,
+      "duration": 4.39,
+      "camera_motion": "static",
+      "zoom_intensity": 1.0,
+      "dialogue": "Dari nyasar gelap-gelapan, malah jadi petualangan paling keren malam ini!"
+    }
+  ]
+}
